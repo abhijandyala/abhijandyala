@@ -33,15 +33,15 @@ I like taking hard ideas from a blank screen to a real product, across web devel
 
 ## Personal Website
 
-<a href="https://abhijandyala.com"><img src="./assets/website-tour.avif" width="100%" alt="A tour of abhijandyala.com: the node-graph hub, the Projects gallery, the Aegis project page, the Achievements gallery and the About page"/></a>
+<a href="https://abhijandyala.com"><img src="./assets/site-tour-3d.avif" width="100%" alt="A tour of abhijandyala.com: a 3D map of six floating islands, the Projects workshop with ValiqAI, and the Achievements trophy room with VexoHacks"/></a>
 
-<div align="center"><sub><a href="https://abhijandyala.com">abhijandyala.com</a> &nbsp;·&nbsp; every project, award and the story behind them, in one interactive map</sub></div>
+<div align="center"><sub><a href="https://abhijandyala.com">abhijandyala.com</a> &nbsp;·&nbsp; a 3D map of six floating islands: every project, award and the story behind them</sub></div>
 
 ## Experience & Education
 
 **Founder & CEO · [ValiqAI](https://valiqai.com)**<br/>
 <sub>Jan 2026 – Present</sub><br/>
-Building an autonomous QA platform as a solo technical founder: browser agents that navigate apps, discover sign-up and login flows, run tests and capture failures with replayable evidence.
+Building an autonomous QA platform as a solo technical founder: browser agents that navigate apps, discover sign-up and login flows, run tests and capture failures with replayable evidence. Pitched it to 10,000+ people at a GenAI event.
 
 **AI Innovator Intern · Bright Tier Solutions**<br/>
 <sub>Dec 2025 – Present</sub><br/>
@@ -215,13 +215,13 @@ Uses real NASA asteroid data (size, speed, trajectory) to simulate impacts on Ea
 | **Honorable Mention** · Open Agent Hackathon 2026<br/><sub>[Domino](https://dominoai.up.railway.app/) · 3,000+ participants from 138 countries · sponsored by NVIDIA, Zetaris, SpaceX AI and Meterless</sub> | Nov 2026 |
 | **2nd Place Overall** · BananaHacks 2026<br/><sub>[SafeSight](https://safesight.up.railway.app/) · 800+ builders from 50+ countries</sub> | Oct 2026 |
 | **Top 10 Finalist** · Emergent × YC VibeCon SF 2026<br/><sub>[Booked](https://docs-build.emergent.host/) · ~5,000 applicants, presented at Y Combinator</sub> | Oct 2026 |
-| **1st Place, Best Use of RocketRide** · Memory Meets Motion Hackathon, SF<br/><sub>[Runbook](https://github.com/abhijandyala/runbook)</sub> | Aug 2026 |
+| **1st Place, Best Use of RocketRide** · Memory Meets Motion Hackathon, SF<br/><sub>[Runbook](https://github.com/abhijandyala/runbook), an AI incident-response agent · Frontier Tower</sub> | Aug 2026 |
 | **1st Place AI Agents, 2× 1st DevTools** · Agents Love You 2, SF<br/><sub>[GhostThread](https://github.com/abhijandyala/ghostthread)</sub> | Jul 2026 |
-| **15th Place Globally** · USAII Global AI Hackathon<br/><sub>6,000+ registrations from 160+ countries</sub> | Jun 2026 |
+| **15th Place Globally** · USAII Global AI Hackathon<br/><sub>6,000+ registrations from 160+ countries · finalist certificate</sub> | Jun 2026 |
 | **4th at Nationals** · FBLA Computer Game & Simulation<br/><sub>[VOCA](https://github.com/abhijandyala/siddy)</sub> | Jun 2026 |
 | **State Champion** · TSA Digital Video Production<br/><sub>*Twisted In Time With Mr. Tesla*</sub> | Apr 2026 |
 | **4th Place, CD14** · Congressional App Challenge<br/><sub>[ChancifyAI](https://www.chancifyai.com/) · U.S. House of Representatives</sub> | Oct 2025 |
-| **1st Place, Data Analysis** · RidgeHacks (BRHS Hackathon) | Jul 2025 |
+| **1st Place, Data Analysis** · [RidgeHacks](https://ridgehacks.us/) (BRHS Hackathon) | Jul 2025 |
 | **High Honors** · Johns Hopkins CTY | Jan 2024 |
 
 <div align="center">
@@ -345,7 +345,7 @@ Uses real NASA asteroid data (size, speed, trajectory) to simulate impacts on Ea
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/abhi-jandyala-7875a12a8/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://abhijandyala.com">abhijandyala.com</a> &nbsp;·&nbsp; <a href="https://valiqai.com">ValiqAI</a> &nbsp;·&nbsp; <a href="mailto:abhi@valiqai.com">abhi@valiqai.com</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/abhij_journey/">Instagram</a>
+<a href="https://www.linkedin.com/in/abhi-jandyala-7875a12a8/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://abhijandyala.com">abhijandyala.com</a> &nbsp;·&nbsp; <a href="https://valiqai.com">ValiqAI</a> &nbsp;·&nbsp; <a href="mailto:abhi@valiqai.com">abhi@valiqai.com</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/abhi_jandyala/">Instagram</a>
 
 <sub>Always open to meeting founders, engineers, and anyone building ambitious things with AI.</sub>
 
