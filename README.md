@@ -73,8 +73,21 @@ Real browsers that use your app like a user would: create accounts, verify email
 <tr>
 <td>
 
+### [Parity](https://vercel-hackathon-mu.vercel.app) · [repo](https://github.com/abhijandyala/Vercel_Hackathon_Parity)
+<a href="https://vercel-hackathon-mu.vercel.app"><img src="./assets/projects/parity.jpg" align="right" width="44%" hspace="10" alt="Parity: can a shopping assistant get the same holiday offer as your customer?"/></a>
+**Same price for every shopper, human or AI** · *Sleigh the Backlog, Vercel*
+
+Checks that a person and an AI shopping agent get the same offer from a store. A real browser shopper and an AI agent go through the same checkout; every price gap becomes a **Vercel Board** task, a **Factory Droid** fixes it in a disposable copy of the store, and a separate verifier retests the fix on a Vercel preview. Nothing goes live until the owner clicks Approve.
+
+`Next.js 16` `Vercel Board` `Vercel Workflow` `AI SDK` `Factory Droids`
+
+</td>
+</tr>
+<tr>
+<td>
+
 ### [A.C.R.E](https://github.com/abhijandyala/sa2026)
-<a href="https://github.com/abhijandyala/sa2026"><img src="./assets/projects/acre.jpg" align="right" width="44%" hspace="10" alt="A.C.R.E: a 10-year crop plan replayed through 45 years of NASA weather"/></a>
+<a href="https://github.com/abhijandyala/sa2026"><img src="./assets/projects/acre.jpg" align="left" width="44%" hspace="10" alt="A.C.R.E: a 10-year crop plan replayed through 45 years of NASA weather"/></a>
 **Test a crop plan before you plant it** · *2nd Place, NASA Space Apps Regionals*
 
 The Agricultural Climate Replay Engine: a farmer marks a field on a satellite map, says what they grow and when, and A.C.R.E replays that plan through **45 years of NASA weather** for that exact spot. It shows how often planting would be too dry or too wet, likely harvest and income, and the tightest cash months, then lets them compare rotations and leave with a dated **10-year plan**. Works on a phone, in any language, with no account.
@@ -87,7 +100,7 @@ The Agricultural Climate Replay Engine: a farmer marks a field on a satellite ma
 <td>
 
 ### [Vocari](https://devpost.com/software/vocari) · [demo](https://www.youtube.com/watch?v=HFialkpQRdE)
-<a href="https://devpost.com/software/vocari"><img src="./assets/projects/vocari.jpg" align="left" width="44%" hspace="10" alt="Vocari: an eye-controlled keyboard that turns first letters into full sentences"/></a>
+<a href="https://devpost.com/software/vocari"><img src="./assets/projects/vocari.jpg" align="right" width="44%" hspace="10" alt="Vocari: an eye-controlled keyboard that turns first letters into full sentences"/></a>
 **Gives a voice back to people who can't speak** · *1st Stripe Track, 3rd Overall, VexoHacks*
 
 Your eyes are the cursor. Type only the first letter of each word and Vocari speaks the whole sentence: a fine-tuned **NVIDIA Nemotron** model runs on the laptop and suggests 3 full sentences, even offline, using what your Vexo band heard earlier in the day. **DO mode** opens the web and buys anything with Stripe, and nothing is paid until you press PAY.
@@ -100,7 +113,7 @@ Your eyes are the cursor. Type only the first letter of each word and Vocari spe
 <td>
 
 ### [Booked](https://docs-build.emergent.host/)
-<a href="https://docs-build.emergent.host/"><img src="./assets/projects/booked.jpg" align="right" width="44%" hspace="10" alt="Booked"/></a>
+<a href="https://docs-build.emergent.host/"><img src="./assets/projects/booked.jpg" align="left" width="44%" hspace="10" alt="Booked"/></a>
 **AI salesperson for small businesses** · *Top 10, YC VibeCon SF*
 
 Answers calls, qualifies leads, books appointments and learns about customers over time. We landed our **first paying customer ($30/month) within 48 hours** of the hackathon.
@@ -113,7 +126,7 @@ Answers calls, qualifies leads, books appointments and learns about customers ov
 <td>
 
 ### [SafeSight](https://safesight.up.railway.app/) · [repo](https://github.com/alleti01/SafeSight)
-<a href="https://safesight.up.railway.app/"><img src="./assets/projects/safesight.jpg" align="left" width="44%" hspace="10" alt="SafeSight"/></a>
+<a href="https://safesight.up.railway.app/"><img src="./assets/projects/safesight.jpg" align="right" width="44%" hspace="10" alt="SafeSight"/></a>
 **Home safety for people living with dementia** · *2nd Overall, BananaHacks*
 
 Film a room, and it finds what could confuse or trip someone. Fine-tuned **YOLO-World on an H100** over ~55K images, raising objects found per room on unseen homes from **42% to 78%**. People in videos are blurred and uploads are deleted after analysis.
@@ -126,7 +139,7 @@ Film a room, and it finds what could confuse or trip someone. Fine-tuned **YOLO-
 <td>
 
 ### [Domino](https://dominoai.up.railway.app/) · [repo](https://github.com/alleti01/Domino) · [deck](https://drive.google.com/drive/folders/1Z_MY50JCxxcAthWYgwo0o7ThD5bHBjmn?usp=sharing)
-<a href="https://dominoai.up.railway.app/"><img src="./assets/projects/domino.jpg" align="right" width="44%" hspace="10" alt="Domino"/></a>
+<a href="https://dominoai.up.railway.app/"><img src="./assets/projects/domino.jpg" align="left" width="44%" hspace="10" alt="Domino"/></a>
 **Finds what a code change will break, before it ships** · *Honorable Mention, Open Agent Hackathon*
 
 Inspired by the Cloudflare and CrowdStrike outages: an AI agent that tests a change against everything it touches, running the original, changed and reverted versions in throwaway sandboxes to prove the cause.
@@ -139,8 +152,8 @@ Inspired by the Cloudflare and CrowdStrike outages: an AI agent that tests a cha
 <td>
 
 ### [SpeakNow](https://www.usespeaknow.com/)
-<a href="https://www.usespeaknow.com/"><img src="./assets/projects/speaknow.jpg" align="left" width="44%" hspace="10" alt="SpeakNow"/></a>
-**AI public speaking coach** · <sub>Aug 2026 – Now</sub>
+<a href="https://www.usespeaknow.com/"><img src="./assets/projects/speaknow.jpg" align="right" width="44%" hspace="10" alt="SpeakNow"/></a>
+**AI public speaking coach** · <sub>Aug 2026</sub>
 
 Practice a speech in front of a **panel of 6 AI judges** and get a scored report on delivery, pacing and clarity. End-to-end recording, analysis, scoring and progress tracking.
 
@@ -152,8 +165,8 @@ Practice a speech in front of a **panel of 6 AI judges** and get a scored report
 <td>
 
 ### [Aegis](https://aegisisr.up.railway.app/)
-<a href="https://aegisisr.up.railway.app/"><img src="./assets/projects/aegis.jpg" align="right" width="44%" hspace="10" alt="Aegis"/></a>
-**Maritime dark-vessel intelligence** · <sub>Jul 2026 – Now</sub>
+<a href="https://aegisisr.up.railway.app/"><img src="./assets/projects/aegis.jpg" align="left" width="44%" hspace="10" alt="Aegis"/></a>
+**Maritime dark-vessel intelligence** · <sub>Jul – Aug 2026</sub>
 
 Tracks ships from live AIS data and flags identity changes, geofence violations and dark-vessel activity. Kalman filtering plus **600-run Monte Carlo simulations** predict where vessels are heading across 10 high-traffic regions.
 
@@ -165,7 +178,7 @@ Tracks ships from live AIS data and flags identity changes, geofence violations 
 <td>
 
 ### [GhostThread](https://github.com/abhijandyala/ghostthread)
-<a href="https://github.com/abhijandyala/ghostthread"><img src="./assets/projects/ghostthread.jpg" align="left" width="44%" hspace="10" alt="GhostThread"/></a>
+<a href="https://github.com/abhijandyala/ghostthread"><img src="./assets/projects/ghostthread.jpg" align="right" width="44%" hspace="10" alt="GhostThread"/></a>
 **Feedback in, shipped fixes out** · *3× 1st Place, Agents Love You 2*
 
 An AI agent that joins Slack, Gmail, Linear and GitHub, finds customer complaints that never became tracked work, files the ticket, makes the code change and opens the PR.
@@ -178,7 +191,7 @@ An AI agent that joins Slack, Gmail, Linear and GitHub, finds customer complaint
 <td>
 
 ### [ChancifyAI](https://www.chancifyai.com/)
-<a href="https://www.chancifyai.com/"><img src="./assets/projects/chancifyai.jpg" align="right" width="44%" hspace="10" alt="ChancifyAI"/></a>
+<a href="https://www.chancifyai.com/"><img src="./assets/projects/chancifyai.jpg" align="left" width="44%" hspace="10" alt="ChancifyAI"/></a>
 **College admissions predictor** · *4th, Congressional App Challenge*
 
 Personalized acceptance odds built on real admissions data, plus college search, profile analysis and an AI college assistant. Used by **350+ students**.
@@ -191,7 +204,7 @@ Personalized acceptance odds built on real admissions data, plus college search,
 <td>
 
 ### [Meteor Madness](https://nasahackathon.up.railway.app/)
-<a href="https://nasahackathon.up.railway.app/"><img src="./assets/projects/meteor-madness.jpg" align="left" width="44%" hspace="10" alt="Meteor Madness"/></a>
+<a href="https://nasahackathon.up.railway.app/"><img src="./assets/projects/meteor-madness.jpg" align="right" width="44%" hspace="10" alt="Meteor Madness"/></a>
 **NASA Space Apps asteroid simulator**
 
 Uses real NASA asteroid data (size, speed, trajectory) to simulate impacts on Earth in an interactive **3D** visualization.
@@ -205,6 +218,28 @@ Uses real NASA asteroid data (size, speed, trajectory) to simulate impacts on Ea
 <div align="center">
 <sub>More on my GitHub: <a href="https://github.com/abhijandyala/Wallio">Wallio</a> · <a href="https://github.com/abhijandyala/runbook">Runbook</a> · <a href="https://github.com/abhijandyala/Proofline">Proofline</a> · <a href="https://github.com/abhijandyala/siddy">VOCA (Roblox)</a></sub>
 </div>
+
+## Open Source Contributions
+
+Pull requests to projects I use:
+
+| Project | Contribution |
+|---|---|
+| <img src="https://github.com/Kilo-Org.png?size=40" width="20" height="20" align="top" alt=""/> **[Kilo Code](https://github.com/Kilo-Org/kilocode)** | Clear workspace indexing data from the CLI, server and VS Code<br/><sub>[#17110](https://github.com/Kilo-Org/kilocode/pull/17110) · open · Dec 2026</sub> |
+| <img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top" alt=""/> **[LiveKit CLI](https://github.com/livekit/livekit-cli)** | Deploy agents from pnpm, npm, Yarn and uv workspaces<br/><sub>[#1175](https://github.com/livekit/livekit-cli/pull/1175) · open · Dec 2026</sub> |
+| <img src="https://github.com/cline.png?size=40" width="20" height="20" align="top" alt=""/> **[Cline](https://github.com/cline/cline)** | Keep separate Plan and Act reasoning effort when split models are on<br/><sub>[#16057](https://github.com/cline/cline/pull/16057) · open · Dec 2026</sub> |
+| <img src="https://github.com/agno-agi.png?size=40" width="20" height="20" align="top" alt=""/> **[Agno](https://github.com/agno-agi/agno)** | A Vercel AI SDK interface for AgentOS<br/><sub>[#12279](https://github.com/agno-agi/agno/pull/12279) · open · Dec 2026</sub> |
+| <img src="https://github.com/mastra-ai.png?size=40" width="20" height="20" align="top" alt=""/> **[Mastra](https://github.com/mastra-ai/mastra)** | Isolated local sandboxes for self-hosted setups: deny-read policies, secure defaults and a cross-OS security test matrix<br/><sub>[branch on my fork](https://github.com/mastra-ai/mastra/compare/main...abhijandyala:mastra:feat/isolated-local-sandboxes-for-self-hosted) · in progress · Dec 2026</sub> |
+| <img src="https://github.com/Domain-Connect.png?size=40" width="20" height="20" align="top" alt=""/> **[Domain Connect](https://github.com/Domain-Connect/Templates)** | Site-verification template for valiqai.com<br/><sub>[#2161](https://github.com/Domain-Connect/Templates/pull/2161) · merged · Oct 2026</sub> |
+
+Tools I built for other open-source projects:
+
+| Built for | What it is |
+|---|---|
+| <img src="https://github.com/steel-dev.png?size=40" width="20" height="20" align="top" alt=""/> **[Steel](https://github.com/steel-dev/steel-browser)** | **[steel-pool](https://github.com/abhijandyala/steel-pool-multi-session-router-for-self-hosted-steel)**: a router that runs a pool of steel-browser containers behind the same `/v1/sessions` API, with Docker Compose, a Helm chart and a load test |
+| <img src="https://github.com/livekit.png?size=40" width="20" height="20" align="top" alt=""/> **[LiveKit Agents](https://github.com/livekit/agents)** | **[Backchannel interruption detector](https://github.com/abhijandyala/self-hosted-backchannel-interruption-detector-for-livekit-ag)**: a CPU-only plugin that tells "hmm", "okay", "haa" and "avunu" apart from real barge-ins, benchmarked on Hindi, Telugu and English calls |
+| <img src="https://github.com/triggerdotdev.png?size=40" width="20" height="20" align="top" alt=""/> **[Trigger.dev](https://github.com/triggerdotdev/trigger.dev)** | **[Realtime for any frontend](https://github.com/abhijandyala/trigger-dev-realtime-for-any-frontend)**: a framework-agnostic browser client for Trigger.dev Realtime, with Svelte 5 and Vue adapters |
+| <img src="https://github.com/pipecat-ai.png?size=40" width="20" height="20" align="top" alt=""/> **[Smart Turn](https://github.com/pipecat-ai/smart-turn)** | **[Indic telephony](https://github.com/abhijandyala/smart-turn-indic-telephony)**: an open Hindi, Hinglish and Indian English eval set and fine-tune so Smart Turn stops cutting callers off on fillers and chunked numbers |
 
 ## Honors & Awards
 
